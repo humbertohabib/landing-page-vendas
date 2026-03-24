@@ -1,0 +1,17 @@
+{
+  "name": "landing-page-vendas",
+  "version": "1.0.0",
+  "description": "MVP de landing page de vendas para lancamento pago, pronto para Render.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "landing-page",
+    "render",
+    "vendas",
+    "lancamento"
+  ],
+  "author": "Humberto Habib",
+  "license": "MIT"
+}
